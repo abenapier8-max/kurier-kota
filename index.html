@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Kurier Kota — Simulator Kurier Malaysia</title>
+<meta name="description" content="Simulator kurier dunia terbuka: pandu motosikal, van dan lori, hantar parcel ke rumah pelanggan di bandar Malaysia. Percuma, main terus di telefon.">
+<meta name="theme-color" content="#090c10">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikon/ikon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud">
+  <div id="topleft">
+    <div id="clockrow"><span id="clock">06:00</span><span id="weathertag">Cerah</span></div>
+    <div id="money">RM0.00</div>
+    <div id="lvlrow"><span id="level">Lv 1 · Rookie</span><span id="xptxt">0/100</span></div>
+    <div class="bar"><div id="xpbar" class="fill xp"></div></div>
+    <div id="stats"><span id="orders">0</span> hantaran · <span id="ontime">0</span> tepat masa</div>
+  </div>
+
+  <div id="topright">
+    <canvas id="minimap"></canvas>
+  </div>
+
+  <div id="bottomright">
+    <div id="speedo">
+      <span id="spd">0</span><span class="unit">km/j</span>
+    </div>
+    <div class="bar"><div id="speedbar" class="fill speed"></div></div>
+    <div class="bar"><div id="fuelbar" class="fill fuel"></div></div>
+    <div class="bar"><div id="dmgbar" class="fill dmg"></div></div>
+    <div id="vehname">Motosikal Kurier</div>
+  </div>
+
+  <div id="arrowwrap">
+    <canvas id="arrow"></canvas>
+    <div id="arrowDist">0 m</div>
+  </div>
+
+  <div id="orderPanel">
+    <div id="orderTitle">Ambil parcel di hub</div>
+    <div id="orderAddr">Tekan E untuk ambil parcel</div>
+    <div id="orderTime">—</div>
+  </div>
+
+  <div id="hint"></div>
+  <div id="toast"></div>
+  <div id="fxFlash"></div>
+</div>
+
+<div id="touch">
+  <div class="pad">
+    <button data-k="up" class="btn up">▲</button>
+    <button data-k="left" class="btn left">◀</button>
+    <button data-k="brake" class="btn down">▼</button>
+    <button data-k="right" class="btn right">▶</button>
+  </div>
+  <div class="acts">
+    <button data-k="enter" class="btn act">E</button>
+    <button data-k="exit" class="btn act">Q</button>
+  </div>
+</div>
+
+<div id="menu" class="show">
+  <div class="card">
+    <div class="logo">KURIER<span>KOTA</span></div>
+    <p class="sub">Simulator kurier dunia terbuka — Malaysia</p>
+    <ul class="feat">
+      <li>Pandu motosikal, van &amp; lori kurier</li>
+      <li>Ambil parcel di hub, hantar ke rumah pelanggan</li>
+      <li>Trafik AI, lampu isyarat, stesen minyak</li>
+      <li>Siang &amp; malam, hujan, jalan basah</li>
+      <li>Kamera orang pertama / ketiga</li>
+    </ul>
+    <button id="btnStart">MULA</button>
+    <div class="keys">
+      <span>WASD / anak panah — gerak</span>
+      <span>E — ambil / hantar / naik</span>
+      <span>Q — turun kenderaan</span>
+      <span>V — pandangan</span>
+      <span>H — hon</span>
+      <span>1 / 2 / 3 — motosikal / van / lori</span>
+      <span>R — tarik ke jalan</span>
+    </div>
+    <p class="foot">Bunyi enjin &amp; hon dijana dalam browser (tiada fail luar).</p>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

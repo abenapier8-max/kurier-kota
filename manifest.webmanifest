@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Kurier Kota",
+  "short_name": "Kurier Kota",
+  "description": "Simulator kurier dunia terbuka Malaysia — pandu motosikal, van dan lori, hantar parcel.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#090c10",
+  "theme_color": "#090c10",
+  "icons": [
+    { "src": "ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikon/ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "ikon/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
